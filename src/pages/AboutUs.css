@@ -1,0 +1,136 @@
+.about-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.value-card {
+  padding: var(--spacing-2xl);
+  transition: all var(--transition-normal);
+}
+
+.value-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255,255,255,0.1);
+}
+
+.value-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.value-icon.mission {
+  background: rgba(0,255,136,0.06);
+  color: var(--accent-neon);
+  border: 1px solid rgba(0,255,136,0.12);
+}
+
+.value-icon.vision {
+  background: rgba(59,130,246,0.08);
+  color: var(--accent-primary);
+  border: 1px solid rgba(59,130,246,0.12);
+}
+
+/* Story section */
+.story-section {
+  padding: var(--spacing-2xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.story-accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent-neon), var(--accent-primary));
+  border-radius: 3px;
+}
+
+.story-content {
+  padding-left: var(--spacing-md);
+}
+
+.story-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.story-section p {
+  line-height: 1.85;
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 30px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, var(--glass-border), var(--accent-neon), var(--glass-border));
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: var(--spacing-xl);
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -26px;
+  top: 18px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+  border: 2px solid var(--text-muted);
+  z-index: 1;
+}
+
+.timeline-dot.active {
+  background: var(--accent-neon);
+  border-color: var(--accent-neon);
+  box-shadow: 0 0 12px rgba(0,255,136,0.4);
+}
+
+.timeline-content {
+  padding: var(--spacing-lg);
+  transition: all var(--transition-normal);
+}
+
+.timeline-content:hover {
+  border-color: rgba(255,255,255,0.1);
+}
+
+.timeline-year {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-neon);
+  margin-bottom: 6px;
+  display: block;
+}
